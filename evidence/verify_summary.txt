@@ -1,0 +1,15 @@
+round 1 cpus=1 spectest    PASS
+round 1 cpus=1 shadowtest  PASS
+round 1 cpus=1 outputtest  PASS
+round 1 cpus=1 committest  PASS
+round 1 cpus=1 commitbig   PASS
+round 1 cpus=1 usertests   PASS
+round 1 cpus=3 spectest    PASS
+round 1 cpus=3 shadowtest  PASS
+round 1 cpus=3 outputtest  PASS
+round 1 cpus=3 committest  PASS
+round 1 cpus=3 commitbig   PASS
+round 1 cpus=3 usertests   PASS
+round 1 agent demo           PASS
+round 1 agent demo --approve PASS
+VERIFY: ALL PASSED

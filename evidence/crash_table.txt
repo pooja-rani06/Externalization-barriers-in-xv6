@@ -1,0 +1,12 @@
+crash point | what happened | state after reboot+recovery
+1 | panic seen=1 | ATOMIC-OLD (nothing applied)
+2 | panic seen=1 | ATOMIC-OLD (nothing applied)
+3 | panic seen=1 | ATOMIC-OLD (nothing applied)
+4 | panic seen=1 | ATOMIC-OLD (nothing applied)
+5 | panic seen=1 | ATOMIC-OLD (nothing applied)
+6 | panic seen=1 | ATOMIC-OLD (nothing applied)
+7 | panic seen=1 | ATOMIC-OLD (nothing applied)
+8 | panic seen=1 | ATOMIC-NEW (everything applied)
+9 | panic seen=1 | ATOMIC-NEW (everything applied)
+10 | panic seen=1 | ATOMIC-NEW (everything applied)
+11 | no crash (past last point) | -

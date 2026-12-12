@@ -1,0 +1,13 @@
+Team ThanOS - Problem 5 (Externalization barriers)
+
+P1 <name>: Shadow isolation + abort
+  new: kernel/shadow.c, kernel/spec.c, user/spectest.c, user/shadowtest.c
+  modified: bio.c, proc.h/c, param.h, syscall.c/h, sysproc.c, defs.h, user.h, usys.pl, Makefile
+P2 <name>: Commit, conflict rule, crash safety
+  new: kernel/speccommit.c, crashrun.sh, user/committest.c, crashtest.c, crashverify.c, commitbig.c
+  modified: log.c, fs.c, param.h
+P3 <name>: Output barrier + GDB
+  new: kernel/specout.c, user/outputtest.c, specrun.c, holdhang.c
+  modified: file.c, file.h, pipe.c, main.c, defs.h
+P4 <name>: Agent, measurements, verification
+  new: agent/agent.py, agent/bridge.py, scripts/plotcost.py, scripts/verify.py, user/costtest.c
